@@ -1,1 +1,1 @@
-Version 8: Brickell day card renamed Brickell Full Day; balcony sunset photo used on card and day page; breakfast timeline changed to exploring for a breakfast spot. Upload all website files to repository root, replacing existing files. Then open site with ?v=8.
+Version 11: Day 1 now includes a Brickell at night featured photograph and a short evening plan after arriving in Miami. Day 2 keeps balcony sunset hero and interior featured section. Upload all website files to repository root, replacing matching files. Refresh ?v=11.
