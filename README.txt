@@ -1,1 +1,1 @@
-Version 11: Day 1 now includes a Brickell at night featured photograph and a short evening plan after arriving in Miami. Day 2 keeps balcony sunset hero and interior featured section. Upload all website files to repository root, replacing matching files. Refresh ?v=11.
+Version 14: Steve and Janet cabin updated to 9218. Other cabins: Lee and Sarah 9226, Haylee and Billy 9222. All other content preserved. Upload files to GitHub repository root, replacing existing files. Refresh ?v=14 after deployment.
