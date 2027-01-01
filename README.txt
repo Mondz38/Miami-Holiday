@@ -1,1 +1,1 @@
-Version 26: Miami night video on 12 Aug, Brickell video on 13 Aug, and 3:30pm Infinity Bay return agreed with resort. Large buttons use the existing in-page player. Upload all site files to GitHub root.
+Version 27: Previous and Next buttons moved below video buttons. Lee M and Sarah S used; other travellers remain first-name only until surnames are confirmed. No guessed initials.
