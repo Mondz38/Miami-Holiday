@@ -1,9 +1,10 @@
 {
-  "name": "Caribbean Adventure 2027",
-  "short_name": "Caribbean 2027",
+  "name": "Miami & Caribbean Adventure 2027",
+  "short_name": "Miami Holiday",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#062d43",
-  "theme_color": "#063b53",
-  "description": "Offline cruise itinerary for MSC World America August 2027"
+  "theme_color": "#063c55",
+  "background_color": "#eef6f7",
+  "description": "Offline Miami and Caribbean cruise holiday guide"
 }
