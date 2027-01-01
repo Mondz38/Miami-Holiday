@@ -1,1 +1,1 @@
-Version 21: MSC ship tour moved to embarkation day 14 August. Infinity Bay coordinator numbers now WhatsApp buttons. Other details retained.
+Version 22: Large polished Watch Full Ship Tour button on embarkation day opens YouTube in a new tab. No inline duplicate video. Other pages retained.
