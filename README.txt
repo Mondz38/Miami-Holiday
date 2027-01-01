@@ -1,1 +1,1 @@
-Version 22: Large polished Watch Full Ship Tour button on embarkation day opens YouTube in a new tab. No inline duplicate video. Other pages retained.
+Version 24: Hotel WhatsApp button grouped with transport and day-pass WhatsApp buttons on Roatan. Removed lower duplicate resort WhatsApp link. All other content unchanged.
