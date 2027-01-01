@@ -1,1 +1,1 @@
-VERSION 6: Removed Prices & notes section from every day. Day-trip costs appear as a small note under The plan. Flight seats remain only in their own section. Gold-dot timeline and photos unchanged. Upload all files when ready.
+VERSION 7: Upload the 8 site files to the existing Miami-Holiday GitHub repository, replacing older files. Keep any other files. Includes Brickell Apartment day, Uber XL, 7-Eleven, short prices under plan, compact seat rows, and gold-dot timeline. Reload with ?v=7 after Pages deploys.
