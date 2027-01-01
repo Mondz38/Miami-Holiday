@@ -4,7 +4,6 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#063c55",
-  "background_color": "#eef6f7",
-  "description": "Offline Miami and Caribbean cruise holiday guide"
+  "background_color": "#edf6f6",
+  "theme_color": "#063c55"
 }
