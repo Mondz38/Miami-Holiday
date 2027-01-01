@@ -1,1 +1,1 @@
-Version 17: Day at sea includes on-demand YouTube full ship tour, removed repetitive Sports Bar caption, and updated Premium Extra Drinks Package note for all six travellers. Upload site files to GitHub root; refresh ?v=17 after deployment. YouTube requires internet.
+Version 18: Ship tour appears as a clickable visual thumbnail. Removed Open on YouTube link. Embed requests captions off, but YouTube viewer preferences may override. Upload site files and refresh ?v=18.
