@@ -1,1 +1,1 @@
-VERSION 7: Upload the 8 site files to the existing Miami-Holiday GitHub repository, replacing older files. Keep any other files. Includes Brickell Apartment day, Uber XL, 7-Eleven, short prices under plan, compact seat rows, and gold-dot timeline. Reload with ?v=7 after Pages deploys.
+Version 8: Brickell day card renamed Brickell Full Day; balcony sunset photo used on card and day page; breakfast timeline changed to exploring for a breakfast spot. Upload all website files to repository root, replacing existing files. Then open site with ?v=8.
