@@ -1,1 +1,1 @@
-Version 29: corrected Oceanic pub photo on 19 August and replaced first full day wording with another day at sea. All other Version 28 changes retained.
+Version 30: cache-busting unique filename for corrected Oceanic pub photo, to avoid previously cached screenshot. All other content preserved.
