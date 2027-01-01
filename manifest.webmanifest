@@ -1,0 +1,9 @@
+{
+  "name": "Caribbean Adventure 2027",
+  "short_name": "Caribbean 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#062d43",
+  "theme_color": "#063b53",
+  "description": "Offline cruise itinerary for MSC World America August 2027"
+}
