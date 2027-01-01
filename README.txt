@@ -1,1 +1,1 @@
-VERSION 5: upload all seven site files to existing Miami-Holiday GitHub repository, replacing older files. Keep other files. Includes flight image, six seat assignments, and restored gold-dot timeline. Refresh with ?v=5 after Pages deploys.
+VERSION 6: Removed Prices & notes section from every day. Day-trip costs appear as a small note under The plan. Flight seats remain only in their own section. Gold-dot timeline and photos unchanged. Upload all files when ready.
