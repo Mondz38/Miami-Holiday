@@ -1,1 +1,1 @@
-Version 16: Based on supplied Version 15 files. Adds 15 August at-sea main photograph, Sports Bar secondary photograph, and ship-wide plan and gold-dot timeline. All previous details and photographs retained. Upload all website files to GitHub repository root and refresh with ?v=16 after deployment.
+Version 17: Day at sea includes on-demand YouTube full ship tour, removed repetitive Sports Bar caption, and updated Premium Extra Drinks Package note for all six travellers. Upload site files to GitHub root; refresh ?v=17 after deployment. YouTube requires internet.
