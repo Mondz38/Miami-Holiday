@@ -1,1 +1,1 @@
-Version 25: Fixed non-responsive video button by ensuring the in-page video dialog exists before JavaScript initializes. Upload files and refresh ?v=25.
+Version 26: Miami night video on 12 Aug, Brickell video on 13 Aug, and 3:30pm Infinity Bay return agreed with resort. Large buttons use the existing in-page player. Upload all site files to GitHub root.
