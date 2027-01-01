@@ -1,1 +1,1 @@
-Version 24: Hotel WhatsApp button grouped with transport and day-pass WhatsApp buttons on Roatan. Removed lower duplicate resort WhatsApp link. All other content unchanged.
+Version 25: Fixed non-responsive video button by ensuring the in-page video dialog exists before JavaScript initializes. Upload files and refresh ?v=25.
