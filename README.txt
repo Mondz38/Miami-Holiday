@@ -1,1 +1,1 @@
-Version 30: cache-busting unique filename for corrected Oceanic pub photo, to avoid previously cached screenshot. All other content preserved.
+Version 31: Ocean Cay photos and relaxed island plan; Costa Maya and Cozumel options; 19:30 confirmed dinner; corrected traveller initials and Airbnb check-in.
