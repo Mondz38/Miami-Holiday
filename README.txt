@@ -1,1 +1,1 @@
-Version 31: Ocean Cay photos and relaxed island plan; Costa Maya and Cozumel options; 19:30 confirmed dinner; corrected traveller initials and Airbnb check-in.
+Version 41: 21 August South Beach photo, Riu Plaza Miami Beach 4-night stay and Uber XL port transfer. No costs, payment details or reservation identifiers published. Future payment tracker deferred.
